@@ -1,0 +1,23 @@
+Modellazione Coccolino
+per Valentina Torres Herrera
+
+
+Bottiglia
+
+Ho iniziato a modellare un cilindro [01](https://github.com/valentinatherrera/labmod17_ex1/commit/23544bba9f6c6e8fd1396b2b6b68feb0d2e82912#diff-a0fd0b4bc6c8f1b0d0d0f54098178325) , ricalcando la base del detersivo attraverso il comando VERTEX [02](https://github.com/valentinatherrera/labmod17_ex1/commit/23544bba9f6c6e8fd1396b2b6b68feb0d2e82912#diff-9be1650ea8e4dda10c297e5b074509a1). Dalla vista frontale ho modificato i vertici seguendo la forma del detersivo! [03](https://github.com/valentinatherrera/labmod17_ex1/commit/23544bba9f6c6e8fd1396b2b6b68feb0d2e82912#diff-c1a05687d2167305e7e9ea04cb7f7667), con il comando EXPORT progressivamente li ho esportati in alto [04](https://github.com/valentinatherrera/labmod17_ex1/commit/23544bba9f6c6e8fd1396b2b6b68feb0d2e82912#diff-7997e70fac821ff4fbfeaccc2187fa6a) ed ho inserito dei LOOP per definire le linee. [05](https://github.com/valentinatherrera/labmod17_ex1/commit/23544bba9f6c6e8fd1396b2b6b68feb0d2e82912#diff-c624a67e5bceb62582afc74b983ffdad) Ho modificato i vertici [06](https://github.com/valentinatherrera/labmod17_ex1/commit/23544bba9f6c6e8fd1396b2b6b68feb0d2e82912#diff-2123a9be19a22e31a77a5094669fe524) prendendo l’immagine (LEFT) come riferimento per controllare i vertici e continuare a perfezionare [07](https://github.com/valentinatherrera/labmod17_ex1/commit/23544bba9f6c6e8fd1396b2b6b68feb0d2e82912#diff-62687e771b9a706b569ecae8c203dac2) la geometria della bottiglia [08](https://github.com/valentinatherrera/labmod17_ex1/commit/23544bba9f6c6e8fd1396b2b6b68feb0d2e82912#diff-810a4a306f108082f03e9d0e6c25f5f0) 
+Per il fondo, invece, ho preso i lati del bordo e attraverso il comando INSERT [09](https://github.com/valentinatherrera/labmod17_ex1/commit/23544bba9f6c6e8fd1396b2b6b68feb0d2e82912#diff-8d50a6047dc04fc3222c6d7fccd15916) ho riconstruito le geometrie della base ricreando scanalature concentriche. [10](https://github.com/valentinatherrera/labmod17_ex1/commit/23544bba9f6c6e8fd1396b2b6b68feb0d2e82912#diff-1ce87e7cd0aa4cce86dc854b45ff8690) Terminando così la geometria della bottiglia. [11](https://github.com/valentinatherrera/labmod17_ex1/commit/23544bba9f6c6e8fd1396b2b6b68feb0d2e82912#diff-c19db6931af028fa66220e2af0655789)
+
+
+Tappo
+
+Per fare il tappo ho cominciato con un cilindro [12](https://github.com/valentinatherrera/labmod17_ex1/commit/23544bba9f6c6e8fd1396b2b6b68feb0d2e82912#diff-77bf42723f0faf7239390648aec557ae), ho preso il comando POLYGON ed ho selezionato il poligono superiore [13](https://github.com/valentinatherrera/labmod17_ex1/commit/23544bba9f6c6e8fd1396b2b6b68feb0d2e82912#diff-459271d3ca5c3f9ee9b0b2a186d77097) ed inferiore ed ho inserito due nuovi poligoni più piccoli. Quello superiore l'ho esportato verso il basso e quello inferiore verso il alto. Poi ai nuovi poligoni interni ne ho inseriti altri da cui ho ricavato il cilindro in mezzo al tappo [14](https://github.com/valentinatherrera/labmod17_ex1/commit/23544bba9f6c6e8fd1396b2b6b68feb0d2e82912#diff-f4d3feb40279ead728c5096472bc83bc). Successivamente ho aggiunto dei loop per rendere la forma arrotondata sopra e nella parte inferiore ho tolto il poligono per rendere il tappo forato.
+Dettaglio tappo [16](https://github.com/valentinatherrera/labmod17_ex1/commit/23544bba9f6c6e8fd1396b2b6b68feb0d2e82912#diff-dd8ee74c71b97bc56f8b0b6f6b170c6f)
+
+Finale
+
+Bottiglia con tappo colorato con wireframe [15](https://github.com/valentinatherrera/labmod17_ex1/commit/23544bba9f6c6e8fd1396b2b6b68feb0d2e82912#diff-c5f973410df5e4fd60aac741e17a1a75)
+Detersivo con materiali [17](https://github.com/valentinatherrera/labmod17_ex1/commit/23544bba9f6c6e8fd1396b2b6b68feb0d2e82912#diff-8432b0d9c0b112e376fb2910bb3d9ec2) [18](https://github.com/valentinatherrera/labmod17_ex1/commit/23544bba9f6c6e8fd1396b2b6b68feb0d2e82912#diff-60e3bdfb661d1f2764a8e11dcb5f9977) [19](https://github.com/valentinatherrera/labmod17_ex1/commit/23544bba9f6c6e8fd1396b2b6b68feb0d2e82912#diff-9d97aa9f06c577a9c006b8b4968db649)
+Vista in alto [base](https://github.com/valentinatherrera/labmod17_ex1/commit/23544bba9f6c6e8fd1396b2b6b68feb0d2e82912#diff-22574be4c2a3c9e10d3c739e89b3ae7f)
+Vista frontale [front](https://github.com/valentinatherrera/labmod17_ex1/commit/23544bba9f6c6e8fd1396b2b6b68feb0d2e82912#diff-b82cc20cbcef200affe2bed73dafc30b)
+Vista laterale [left](https://github.com/valentinatherrera/labmod17_ex1/commit/23544bba9f6c6e8fd1396b2b6b68feb0d2e82912#diff-dbc2d0ba470a69fd5cfebd6a2dacf215)
+Vista prospettica [perspective](https://github.com/valentinatherrera/labmod17_ex1/commit/23544bba9f6c6e8fd1396b2b6b68feb0d2e82912#diff-e457e00de1aac9267e7245d129423efb)
